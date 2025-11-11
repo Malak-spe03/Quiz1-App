@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:malakquiz/selectCard.dart';
 
 void main() {
   runApp(const MainApp());
@@ -11,9 +12,8 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
-        ),
+        backgroundColor: Color.fromARGB(255, 221, 10, 91),
+        body: Selectcard(),
       ),
     );
   }
